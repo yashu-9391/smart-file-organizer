@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>File Manager — FileVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-icon"><i class="bi bi-archive-fill"></i></div>
+    <span class="brand-name">FileVault</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="/" class="nav-item"><i class="bi bi-grid-fill"></i> Dashboard</a>
+    <a href="/upload-page" class="nav-item"><i class="bi bi-cloud-arrow-up-fill"></i> Upload</a>
+    <a href="/manager" class="nav-item active"><i class="bi bi-folder2-open"></i> File Manager</a>
+  </nav>
+  <div class="sidebar-footer">
+    <div class="storage-label">Storage Used</div>
+    <div class="storage-bar"><div class="storage-fill" id="storageFill"></div></div>
+    <div class="storage-text" id="storageText">Calculating...</div>
+  </div>
+</div>
+
+<div class="main-content">
+  <div class="topbar">
+    <div class="page-title">File Manager</div>
+    <div class="search-wrap">
+      <i class="bi bi-search"></i>
+      <input type="text" id="managerSearch" placeholder="Search files..." autocomplete="off" oninput="filterTable()"/>
+    </div>
+  </div>
+
+  <!-- FILTER TABS -->
+  <div class="filter-tabs">
+    <button class="ftab active" data-cat="all" onclick="switchTab(this,'all')">All</button>
+    <button class="ftab" data-cat="images" onclick="switchTab(this,'images')"><i class="bi bi-image"></i> Images</button>
+    <button class="ftab" data-cat="documents" onclick="switchTab(this,'documents')"><i class="bi bi-file-earmark-text"></i> Docs</button>
+    <button class="ftab" data-cat="videos" onclick="switchTab(this,'videos')"><i class="bi bi-camera-video"></i> Videos</button>
+    <button class="ftab" data-cat="audio" onclick="switchTab(this,'audio')"><i class="bi bi-music-note"></i> Audio</button>
+    <button class="ftab" data-cat="others" onclick="switchTab(this,'others')"><i class="bi bi-file-earmark"></i> Others</button>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-wrap">
+    <table class="file-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Size</th>
+          <th>Uploaded</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="fileTableBody">
+        <tr><td colspan="5" class="text-center py-4">Loading files…</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- PREVIEW MODAL -->
+<div class="modal fade" id="previewModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content glass-modal">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="previewModalLabel">Preview</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center" id="previewBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- RENAME MODAL -->
+<div class="modal fade" id="renameModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content glass-modal">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Rename File</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="renameOldName"/>
+        <input type="hidden" id="renameCategory"/>
+        <label class="form-label text-light">New filename</label>
+        <input type="text" class="form-control dark-input" id="renameNewName"/>
+        <div class="mt-2 text-danger small" id="renameError"></div>
+      </div>
+      <div class="modal-footer border-0">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button class="btn btn-accent" onclick="confirmRename()">Rename</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/js/manager.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+{
+  "others/files.json": {
+    "name": "files.json",
+    "original_name": "files.json",
+    "category": "others",
+    "size": 2,
+    "size_str": "2 B",
+    "hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "uploaded_at": "2026-03-15T19:48:01.539470",
+    "duplicate_of": null
+  },
+  "others/app_1.py": {
+    "name": "app_1.py",
+    "original_name": "app.py",
+    "category": "others",
+    "size": 9764,
+    "size_str": "9.5 KB",
+    "hash": "fa804fa195dcb865a9ea7250c68a8ee1",
+    "uploaded_at": "2026-03-15T19:48:01.542479",
+    "duplicate_of": null
+  },
+  "others/README.md": {
+    "name": "README.md",
+    "original_name": "README.md",
+    "category": "others",
+    "size": 3865,
+    "size_str": "3.8 KB",
+    "hash": "21db371e85af0056155660d450842e4b",
+    "uploaded_at": "2026-03-15T19:48:01.545476",
+    "duplicate_of": null
+  },
+  "others/index.html": {
+    "name": "index.html",
+    "original_name": "index.html",
+    "category": "others",
+    "size": 4892,
+    "size_str": "4.8 KB",
+    "hash": "0a11c91420b1dc7d692e48bc80d6a1bc",
+    "uploaded_at": "2026-03-15T19:48:01.548428",
+    "duplicate_of": null
+  },
+  "others/smart-file-organizer.zip": {
+    "name": "smart-file-organizer.zip",
+    "original_name": "smart-file-organizer.zip",
+    "category": "others",
+    "size": 23950,
+    "size_str": "23.4 KB",
+    "hash": "b22d5cbb82db85277b4a6c600192f6fd",
+    "uploaded_at": "2026-03-15T19:48:01.550617",
+    "duplicate_of": null
+  },
+  "others/style.css": {
+    "name": "style.css",
+    "original_name": "style.css",
+    "category": "others",
+    "size": 18184,
+    "size_str": "17.8 KB",
+    "hash": "32d438d11bf5369287a3614b677ad152",
+    "uploaded_at": "2026-03-15T19:48:01.552624",
+    "duplicate_of": null
+  },
+  "documents/requirements_1.txt": {
+    "name": "requirements_1.txt",
+    "original_name": "requirements.txt",
+    "category": "documents",
+    "size": 29,
+    "size_str": "29 B",
+    "hash": "7192ffd90799c706838f0a82b47c5670",
+    "uploaded_at": "2026-03-15T19:48:01.554624",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-13_192432.png": {
+    "name": "Screenshot_2026-03-13_192432.png",
+    "original_name": "Screenshot 2026-03-13 192432.png",
+    "category": "images",
+    "size": 533118,
+    "size_str": "520.6 KB",
+    "hash": "1d24c50eba2ac766a84f7695fd5bc9d3",
+    "uploaded_at": "2026-03-15T21:07:40.065080",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-13_220538.png": {
+    "name": "Screenshot_2026-03-13_220538.png",
+    "original_name": "Screenshot 2026-03-13 220538.png",
+    "category": "images",
+    "size": 197809,
+    "size_str": "193.2 KB",
+    "hash": "692031c7ec657a9fa163ced8fa4ceb35",
+    "uploaded_at": "2026-03-15T21:07:40.069157",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-14_181022.png": {
+    "name": "Screenshot_2026-03-14_181022.png",
+    "original_name": "Screenshot 2026-03-14 181022.png",
+    "category": "images",
+    "size": 17934,
+    "size_str": "17.5 KB",
+    "hash": "df609cf6f28ac37201c3476cc5c32f49",
+    "uploaded_at": "2026-03-15T21:07:40.072157",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-14_202338.png": {
+    "name": "Screenshot_2026-03-14_202338.png",
+    "original_name": "Screenshot 2026-03-14 202338.png",
+    "category": "images",
+    "size": 84758,
+    "size_str": "82.8 KB",
+    "hash": "427df1c4a042da7b6c2c9b728af1c71d",
+    "uploaded_at": "2026-03-15T21:07:40.075157",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-14_202952.png": {
+    "name": "Screenshot_2026-03-14_202952.png",
+    "original_name": "Screenshot 2026-03-14 202952.png",
+    "category": "images",
+    "size": 35124,
+    "size_str": "34.3 KB",
+    "hash": "7f867c8fd11178464b01f7086301eab6",
+    "uploaded_at": "2026-03-15T21:07:40.077325",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-14_203523.png": {
+    "name": "Screenshot_2026-03-14_203523.png",
+    "original_name": "Screenshot 2026-03-14 203523.png",
+    "category": "images",
+    "size": 43628,
+    "size_str": "42.6 KB",
+    "hash": "a3153bbf73898dca3ca8f575428430ed",
+    "uploaded_at": "2026-03-15T21:07:40.079324",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-14_204341.png": {
+    "name": "Screenshot_2026-03-14_204341.png",
+    "original_name": "Screenshot 2026-03-14 204341.png",
+    "category": "images",
+    "size": 49399,
+    "size_str": "48.2 KB",
+    "hash": "1c6359551fbdea3b6e296d7182ecca4e",
+    "uploaded_at": "2026-03-15T21:07:40.082865",
+    "duplicate_of": null
+  },
+  "images/Screenshot_2026-03-15_102410.png": {
+    "name": "Screenshot_2026-03-15_102410.png",
+    "original_name": "Screenshot 2026-03-15 102410.png",
+    "category": "images",
+    "size": 114030,
+    "size_str": "111.4 KB",
+    "hash": "b375d6d3d048afc60515efac8784142b",
+    "uploaded_at": "2026-03-15T21:07:40.085870",
+    "duplicate_of": null
+  },
+  "videos/15.03.2026_14.39.52_REC.mp4": {
+    "name": "15.03.2026_14.39.52_REC.mp4",
+    "original_name": "15.03.2026_14.39.52_REC.mp4",
+    "category": "videos",
+    "size": 1853622,
+    "size_str": "1.8 MB",
+    "hash": "b5fe6af83d31e05c2d7998232258a4e9",
+    "uploaded_at": "2026-03-15T21:07:50.958572",
+    "duplicate_of": null
+  },
+  "videos/15.03.2026_14.52.13_REC.mp4": {
+    "name": "15.03.2026_14.52.13_REC.mp4",
+    "original_name": "15.03.2026_14.52.13_REC.mp4",
+    "category": "videos",
+    "size": 12766356,
+    "size_str": "12.2 MB",
+    "hash": "ce6e92d946116e4bce558aaecc4c9bb2",
+    "uploaded_at": "2026-03-15T21:07:51.059849",
+    "duplicate_of": null
+  },
+  "videos/15.03.2026_14.58.39_REC.mp4": {
+    "name": "15.03.2026_14.58.39_REC.mp4",
+    "original_name": "15.03.2026_14.58.39_REC.mp4",
+    "category": "videos",
+    "size": 4506674,
+    "size_str": "4.3 MB",
+    "hash": "ab7df98fe3a59c79a463241143943d83",
+    "uploaded_at": "2026-03-15T21:07:51.094824",
+    "duplicate_of": null
+  },
+  "images/assassins-creed-1920x1200-16786_2.jpeg": {
+    "name": "assassins-creed-1920x1200-16786_2.jpeg",
+    "original_name": "assassins-creed-1920x1200-16786.jpeg",
+    "category": "images",
+    "size": 691402,
+    "size_str": "675.2 KB",
+    "hash": "91310d52f32760f0297f28e3ce30e78e",
+    "uploaded_at": "2026-03-15T21:08:04.613322",
+    "duplicate_of": null
+  },
+  "images/assassins-creed-1920x1200-16786_3.jpeg": {
+    "name": "assassins-creed-1920x1200-16786_3.jpeg",
+    "original_name": "assassins-creed-1920x1200-16786.jpeg",
+    "category": "images",
+    "size": 691402,
+    "size_str": "675.2 KB",
+    "hash": "91310d52f32760f0297f28e3ce30e78e",
+    "uploaded_at": "2026-03-15T21:08:12.738468",
+    "duplicate_of": "images/assassins-creed-1920x1200-16786_2.jpeg"
+  },
+  "documents/test_doc.txt": {
+    "name": "test_doc.txt",
+    "original_name": "test_doc.txt",
+    "category": "documents",
+    "size": 30,
+    "size_str": "30 B",
+    "hash": "af4241ded05b0f44f3872dbce6a9efad",
+    "uploaded_at": "2026-03-15T21:28:57.543006",
+    "duplicate_of": null
+  }
+}
